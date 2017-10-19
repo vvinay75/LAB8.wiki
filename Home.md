@@ -22,6 +22,10 @@ UMKC Student ID: 16252878
 > ## `When we enter data in google custom search box the search data gets displayed in two tabs i.e., information can be retrieved from web and images can be retrieved from image tab.`
 > ![](https://github.com/vvinay75/LAB8/blob/master/Documentation/google%20results.png?raw=true)
 
+> ## `DISPLAYING IN TWO TABS ONE IS WEB AND SECOND IS IMAGE TAB`
+> ![](https://github.com/vvinay75/LAB8/blob/master/Documentation/Screenshot%20(195).png?raw=true)
+> ![](https://github.com/vvinay75/LAB8/blob/master/Documentation/google%20image%20search.png?raw=true)
+
 
 > ## `The REST call is made through WebStorm, where we retrieve the JSON data for the images:`
 > ![](https://github.com/vvinay75/LAB8/blob/master/Documentation/REST%20CAll.JPG?raw=true)
